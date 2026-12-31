@@ -1,0 +1,29 @@
+﻿# Build outputs
+build/
+out/
+cmake-build-*/
+
+# Third-party SDKs (clone separately, see README)
+external/
+
+# Local / unrelated project folders
+bootyblaster/
+catblaster/
+chef-penguin/
+fork-on/
+forkgit-it/
+sharon-plus/
+spidermite/
+%LOCALAPPDATA%/
+
+# IDE / OS junk
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+Thumbs.db
+.DS_Store
+
+# Generated
+entry.i
